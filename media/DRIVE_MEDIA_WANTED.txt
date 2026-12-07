@@ -1,0 +1,2 @@
+# none: the demo (media/demo.mp4, media/demo.gif) was rendered locally from comma2k19 (MIT) with the detector and the geometry in this repo.
+# The cloud-drive index of 7 Dec lists no per-object distance or lead-distance video (checked: terms distance, lead, YOLO, object in DRIVE_VIDEO_INDEX.csv).

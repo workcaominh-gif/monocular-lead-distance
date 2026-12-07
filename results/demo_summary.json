@@ -1,0 +1,18 @@
+{
+ "frames": 160,
+ "frames_with_horizon_fit": 156,
+ "frames_with_lead": 154,
+ "speed_kmh_min_max": [
+  58.2,
+  72.2
+ ],
+ "object_frames_with_both_estimates_under_40m": 177,
+ "median_rel_diff_ground_vs_size": 0.133,
+ "max_rel_diff_ground_vs_size": 2.274,
+ "lead_frames_with_both_estimates": 150,
+ "lead_median_rel_diff_ground_vs_size": 0.14,
+ "lead_distance_first_last_m": [
+  28.4,
+  57.1
+ ]
+}

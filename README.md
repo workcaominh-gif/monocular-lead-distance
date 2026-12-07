@@ -4,7 +4,11 @@ Distance to the car in front, and to other road users, from a single camera. A B
 
 ## Demo
 
-![Lead distance on a comma2k19 night drive](media/demo.gif)
+<!-- inline-videos -->
+**Full 16-second clip with the overlay** ([full-quality file](media/demo.mp4))
+
+https://github.com/user-attachments/assets/e3592b8d-8c7a-40d8-bde9-7708388af5ba
+
 
 [Full 16-second clip with the overlay](media/demo.mp4) (comma2k19 segment, 58 to 72 km/h from the CAN bus). Green boxes are cars with the distance in metres; the thick box is the lead car chosen by a simple in-path rule; "~" marks size-only (rough) estimates; the thin line is the fitted horizon. The top lines show the horizon, the lead distance with both estimates, the CAN speed and the Circular 38/2024 gap for that speed. In the clip the lead car closes from 28 m to 15 m at 58 to 72 km/h while the required gap is 55 m (the table has a 35 m row only at 60 km/h or less, 55 m above 60), so the status reads "too close". The distances are estimates; the camera height (1.3 m) is an assumption.
 
